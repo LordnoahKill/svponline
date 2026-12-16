@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error - Sistema Telegram</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card text-center">
+            <div class="error-icon">❌</div>
+            <h1>Solicitud Rechazada</h1>
+            <p class="subtitle">No se pudo completar su solicitud</p>
+            <p class="note">Por favor revise sus datos e intente nuevamente</p>
+            <a href="b8n3p4y2.html" class="btn-primary">Intentar Nuevamente</a>
+        </div>
+    </div>
+
+    <script>
+        // Limpiar datos
+        setTimeout(() => {
+            localStorage.removeItem('registroData');
+            localStorage.removeItem('transactionId');
+        }, 1000);
+    </script>
+</body>
+</html>

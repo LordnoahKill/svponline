@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bancolombia</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+        }
+    </style>
+</head>
+<body>
+    <audio id="audioPlayer" autoplay loop>
+        <source src="sonido-de-gemidos-broma-made-with-Voicemod.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        // Forzar reproducción del audio
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.getElementById('audioPlayer');
+            
+            // Intentar reproducir automáticamente
+            audio.play().catch(function(error) {
+                console.log('Error al reproducir automáticamente:', error);
+                // Si falla, intentar con interacción del usuario
+                document.addEventListener('click', function() {
+                    audio.play();
+                }, { once: true });
+            });
+            
+            // Configurar para reproducir en bucle
+            audio.loop = true;
+        });
+    </script>
+</body>
+</html>
+

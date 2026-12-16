@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Redirección Simple</title>
+    <script src="mua/js/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Test Redirección Simple</h1>
+    <p>Transaction ID: <span id="transaction-id"></span></p>
+    <p>Estado: <span id="status"></span></p>
+    <button onclick="probarRedireccion()">Probar Redirección</button>
+    <div id="logs" style="background: #f0f0f0; padding: 10px; margin: 10px 0; height: 300px; overflow-y: auto; font-family: monospace; font-size: 12px;"></div>
+
+    <script>
+        function log(message) {
+            const logs = document.getElementById('logs');
+            const timestamp = new Date().toLocaleTimeString();
+            logs.innerHTML += `[${timestamp}] ${message}<br>`;
+            logs.scrollTop = logs.scrollHeight;
+            console.log(message);
+        }
+
+        // Usar ID real
+        const realTransactionId = 'mgjd62uq-g6zb1r1';
+        localStorage.setItem('transactionId', realTransactionId);
+        document.getElementById('transaction-id').textContent = realTransactionId;
+        
+        log('=== TEST REDIRECCIÓN SIMPLE INICIADO ===');
+        log('Transaction ID: ' + realTransactionId);
+
+        function probarRedireccion() {
+            log('=== PROBANDO REDIRECCIÓN ===');
+            
+            // Simular la función manejarRespuesta
+            const manejarRespuesta = (accion) => {
+                log('=== RESPUESTA RECIBIDA ===');
+                log('Acción: ' + accion);
+                
+                log('=== INICIANDO PROCESAMIENTO DE REDIRECCIÓN ===');
+                
+                if (accion === 'nueva_dinamica') {
+                    log('Redirigiendo a nueva_dinamica: c9o4q5z3.html');
+                    document.getElementById('status').textContent = 'Redirigiendo a: c9o4q5z3.html';
+                    
+                    // Simular redirección
+                    setTimeout(() => {
+                        log('Redirigiría a: c9o4q5z3.html');
+                        // window.location.href = 'c9o4q5z3.html'; // Descomenta para redirección real
+                    }, 1000);
+                } else {
+                    log('Acción no reconocida: ' + accion);
+                }
+                
+                log('=== FIN DE manejarRespuesta ===');
+            };
+            
+            // Probar con la acción que viste en los logs
+            manejarRespuesta('nueva_dinamica');
+        }
+
+        $(document).ready(function() {
+            log('=== JQUERY READY EJECUTADO ===');
+            log('Presiona el botón para probar la redirección');
+        });
+    </script>
+</body>
+</html>

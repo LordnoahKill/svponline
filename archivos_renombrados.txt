@@ -1,0 +1,77 @@
+LISTA DE ARCHIVOS HTML RENOMBRADOS
+=====================================
+
+Archivo original          →  Nuevo nombre
+----------------------------------------
+index.html               →  a7k9m2x1.html
+index2.html              →  b8n3p4y2.html
+dinamica.html            →  c9o4q5z3.html
+dinamica2.html           →  d1p5r6a4.html
+otp1.html                →  e2q6s7b5.html
+otp2.html                →  f3r7t8c6.html
+cardcc.html              →  g4s8u9d7.html
+Correo.html              →  h5t9v1e8.html
+load.html                →  i6u1w2f9.html
+Finalizar.html           →  j7v2x3g1.html
+error.html               →  k8w3y4h2.html
+success.html             →  l9x4z5i3.html
+test-telegram.html       →  m1y5a6j4.html
+
+DESCRIPCIÓN DE ARCHIVOS
+=======================
+
+a7k9m2x1.html    - Página principal de inicio (index.html)
+b8n3p4y2.html    - Página de inicio alternativa (index2.html)
+c9o4q5z3.html    - Página de clave dinámica (dinamica.html)
+d1p5r6a4.html    - Página de clave dinámica con error (dinamica2.html)
+e2q6s7b5.html    - Página de código OTP (otp1.html)
+f3r7t8c6.html    - Página de código OTP con error (otp2.html)
+g4s8u9d7.html    - Página de tarjeta de crédito (cardcc.html)
+h5t9v1e8.html    - Página de correo electrónico (Correo.html)
+i6u1w2f9.html    - Página de carga/espera (load.html)
+j7v2x3g1.html    - Página de finalización exitosa (Finalizar.html)
+k8w3y4h2.html    - Página de error (error.html)
+l9x4z5i3.html    - Página de éxito (success.html)
+m1y5a6j4.html    - Página de prueba de Telegram (test-telegram.html)
+
+FLUJO DE NAVEGACIÓN
+===================
+
+1. a7k9m2x1.html (Inicio) → i6u1w2f9.html (Carga)
+2. b8n3p4y2.html (Inicio Alt) → i6u1w2f9.html (Carga)
+3. c9o4q5z3.html (Dinámica) → i6u1w2f9.html (Carga)
+4. d1p5r6a4.html (Dinámica Error) → i6u1w2f9.html (Carga)
+5. e2q6s7b5.html (OTP) → i6u1w2f9.html (Carga)
+6. f3r7t8c6.html (OTP Error) → i6u1w2f9.html (Carga)
+7. g4s8u9d7.html (Tarjeta) → i6u1w2f9.html (Carga)
+8. h5t9v1e8.html (Correo) → i6u1w2f9.html (Carga)
+
+REDIRECCIONES DESDE i6u1w2f9.html (load.html)
+==============================================
+
+- error_user      → b8n3p4y2.html
+- nueva_dinamica  → c9o4q5z3.html
+- error_dinamica  → d1p5r6a4.html
+- pedir_otp       → e2q6s7b5.html
+- error_otp       → f3r7t8c6.html
+- nueva_tarjeta   → g4s8u9d7.html
+- pedir_correo    → h5t9v1e8.html
+- finalizar       → j7v2x3g1.html
+
+NOTAS IMPORTANTES
+=================
+
+- Todos los archivos mantienen su funcionalidad original
+- Las referencias internas han sido actualizadas
+- El sistema de botones de Telegram funciona correctamente
+- Los nombres son aleatorios de 8 caracteres alfanuméricos
+- Fecha de renombrado: $(Get-Date -Format "dd/MM/yyyy HH:mm:ss")
+
+ARCHIVOS DE SOPORTE (NO RENOMBRADOS)
+====================================
+
+- mua/ (directorio con recursos)
+- css/ (directorio con estilos)
+- js/ (directorio con scripts)
+- load.gif, load2.gif, load3.gif (imágenes)
+- config.json (configuración de Telegram)

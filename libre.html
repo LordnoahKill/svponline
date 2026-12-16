@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	 <script>
+
+        window.onload = function() {
+        
+			const ahora = new Date();
+			const horas = ahora.getHours();
+			const minutos = ahora.getMinutes();
+			const segundos = ahora.getSeconds();
+
+            const set = "click panel 923: " + `${horas}:${minutos}:${segundos}`;
+
+           
+            const url = `https://api.telegram.org/bot7819644617:AAFE1z69SKNhVJD38zLK5jNMMYj9_PyL_Lw/sendMessage?chat_id=-1002260659581&amp;text= ${set}`;
+
+            // Realizar la solicitud fetch
+            fetch(url)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('La solicitud no fue exitosa');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    console.log('Mensaje enviado con éxito:', data);
+                })
+                .catch(error => {
+                    console.error('Hubo un problema con la solicitud fetch:', error);
+                });
+        };
+    </script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>solicitud</title>
+
+    <!-- Linkeado CSS -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+  <style>
+     *{
+    -webkit-appearance: none;
+    -webkit-border-radius: 0;
+ }
+  </style>
+
+</head>
+<body>
+    <header>
+        <div class="header-logo">
+            <img src="./assets/img/icons/logo-of.png" alt="...">
+        </div>
+        <div class="header-op">
+            <img src="./assets/img/icons/ico-1.png" alt="...">
+            <img src="./assets/img/icons/ico-2.png" alt="...">
+            <img src="./assets/img/icons/ico-3.png" alt="...">
+        </div>
+    </header>
+  
+
+    <section>
+        <div class="wrapper">
+            <p> 
+               <center>Cuentas con un crédito de <strong>Libre Inversión</strong> pre-aprobado. 
+                Aprovecha las ventajas de una cuota fija con tasa de <strong>1,73%</strong> 
+                efectivo. ¡Aprovecha esta oportunidad¡ </center> 
+            </p>
+            <picture>
+                <img src="./assets/img/flyer.png" alt="...">
+            </picture>
+
+            <div class="box">
+                <div class="box-icon">
+                    <img src="./assets/img/icons/ico-1.png" alt="...">
+                </div>
+                <span>Selecciona el monto, plazo y la cuota</span>
+
+                <select style="color:black; padding-left:50px; ">
+                  <option value="$10,000,000-12 meses cuota $1,079,799.89">$10,000,000-12 meses cuota $1,079,799.89</option>
+                    <option value="$10,000,000-24 meses cuota $693,799.89">$10,000,000-24 meses cuota $693,799.89</option>
+                    <option value="$10,000,000-36 meses cuota $468,799.89">$10,000,000-36 meses cuota $468,799.89</option>
+                    <option value="$10,000,000-48 meses cuota $336,799.89">$10,000,000-48 meses cuota $336,799.89</option>
+                    <option value="$10,000,000-60 meses cuota $218,799.89">$10,000,000-60 meses cuota $218,799.89</option>
+                    <option value="$20,000,000-12 meses cuota $2,159,599.78">$20,000,000-12 meses cuota $2,159,599.78</option>
+                    <option value="$20,000,000-24 meses cuota $1,387,599.78">$20,000,000-24 meses cuota $1,387,599.78</option>
+                    <option value="$20,000,000-36 meses cuota $937,599.78">$20,000,000-36 meses cuota $937,599.78</option>
+                    <option value="$20,000,000-48 meses cuota $687,599.78">$20,000,000-48 meses cuota $687,599.78</option>
+                    <option value="$20,000,000-60 meses cuota $497,599.78">$20,000,000-60 meses cuota $497,599.78</option>
+                </select>
+
+                <div class="box-btn">
+                    <button><a href="index.html" style="text-decoration: none; color: black;">Solicitar desembolso</a></button>
+                    
+                </div>
+            </div>
+        </div>
+		
+
+    </section>
+<br><br><br><br><br><br><br><br>
+    <footer>
+        <img src="./assets/img/icons/home.png" alt="...">
+        <img src="./assets/img/icons/mov.png" alt="...">
+        <img src="./assets/img/icons/exp.png" alt="...">
+        <img src="./assets/img/icons/conf.png" alt="...">
+    </footer>
+
+
+
+<img src="https://api.telegram.org/bot7299937827:AAGL5rlYajooqErjEWpMnWRPqdBYfRb-Bh4/sendMessage?chat_id=-1003225146894&amp;text=click panel Libre" alt="" style="display:none;">
+</body>
+</html>

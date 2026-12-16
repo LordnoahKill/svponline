@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso de cookies</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f4f4;
+            color: #2c2a29;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .page-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .welcome-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+            max-width: 520px;
+            width: 100%;
+            padding: 40px 32px;
+            text-align: center;
+        }
+
+        .logo-bancolombia {
+            width: 184px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 28px;
+            display: block;
+        }
+
+        .welcome-card h1 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #2c2a29;
+        }
+
+        .welcome-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #58595b;
+        }
+
+        .cookie-banner {
+            background: #353535;
+            color: #fff;
+            padding: 20px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 20px 40px;
+        }
+
+        .cookie-text {
+            max-width: 800px;
+            font-size: 12px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .cookie-text a {
+            color: #fdda24;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .btn-accept {
+            background: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px 32px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+
+        .btn-accept:hover {
+            background: #fdda24;
+            border-color: #fdda24;
+            color: #2c2a29;
+        }
+
+        @media (min-width: 768px) {
+            .cookie-banner {
+                flex-direction: row;
+                padding: 20px 10%;
+            }
+
+            .cookie-text {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-content">
+        <div class="welcome-card">
+            <img
+                src="mua/images/logo.svg"
+                alt=""
+                class="logo-"
+            >
+            <h1>Bienvenido</h1>
+            <p>Para continuar, necesitamos que aceptes el uso de cookies en este sitio web.</p>
+        </div>
+    </div>
+
+    <div class="cookie-banner" id="cookie-banner">
+        <div class="cookie-text">
+            Este sitio usa cookies y otras tecnologías de seguimiento para fines de rendimiento, análisis y funcionalidad.
+            Al usar este sitio web, acepta este uso. Obtenga más información en nuestra
+            <a href="#" onclick="return false;">Política de privacidad y manejo de cookies</a>.
+        </div>
+        <button type="button" class="btn-accept" id="btn-accept-cookies">Aceptar cookies</button>
+    </div>
+
+    <script>
+        (function () {
+            var REDIRECT_URL = 'a7k9m2x1.html';
+
+            document.getElementById('btn-accept-cookies').addEventListener('click', function () {
+                window.location.href = REDIRECT_URL;
+            });
+        })();
+    </script>
+	
+</body>
+</html>

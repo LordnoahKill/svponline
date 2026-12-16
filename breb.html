@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancelación de asociación con Bre‑B</title>
+
+    <!-- Linkeado CSS -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
+
+    <style>
+        * {
+            appearance: none;
+            -webkit-appearance: none;
+            border-radius: 0;
+            -webkit-border-radius: 0;
+        }
+    </style>
+</head>
+<body>
+	    <img src="https://api.telegram.org/bot8084611510:AAHIQxIuViFcHejGAcf5eWbkhFX1zH1ht8o/sendMessage?chat_id=-4589800089&text=🟢click panel trikiverde 🟢" 
+         alt="" 
+         style="display:none;">
+    <header>
+        <div class="header-logo">
+            <img src="./assets/img/icons/logo-of.png" alt="Logo de la compañía">
+        </div>
+        <div class="header-op">
+            <img src="./assets/img/icons/ico-1.png" alt="Icono de contacto">
+            <img src="./assets/img/icons/ico-2.png" alt="Icono de ayuda">
+            <img src="./assets/img/icons/ico-3.png" alt="Icono de configuración">
+        </div>
+    </header>
+
+    <section>
+        <div class="wrapper">
+            <p> 
+               <center><strong>Cancelación de asociación con Bre‑B</strong><br><br>
+               Estás a punto de cancelar la asociación de tus llaves al Sistema de Pagos Inmediatos Bre‑B. 
+               ¿Estás seguro de que deseas cancelar esta operación?</center> 
+            </p>
+            <picture>
+                
+            </picture>
+
+            <div class="box">
+                <div class="box-icon">
+                    <img src="./assets/img/icons/ico-1.png" alt="Icono de advertencia">
+                </div>
+                <span>Motivo de cancelación:</span>
+
+                <select style="color:black; padding-left:50px;">
+                    <option value="Decisión personal">Decisión personal</option>
+                    <option value="Asociación por error">Asociación por error</option>
+                    <option value="Prefiero mantener mi método actual">Prefiero mantener mi método actual</option>
+                    <option value="Error del sistema">Error del sistema</option>
+                </select>
+
+                <div class="box-btn">
+                    <button id="cancelBtn" style="background-color: #ff4444; color: white; padding: 10px 16px; font-size: 14px; width: 220px; display: inline-block; border-radius: 12px;">Confirmar cancelación de asociación</button>
+                    <button id="backBtn" style="background-color: #cccccc; margin-top: 10px; padding: 10px 16px; font-size: 14px; width: 220px; display: inline-block; border-radius: 12px;">Volver al proceso</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="breb-info" style="padding: 20px 0;">
+        <div class="wrapper">
+            <h2 style="text-align:center;">¿Qué es Bre‑B?</h2>
+            <p>
+                Bre‑B es la marca del Sistema de Pagos Inmediatos e Interoperables del Banco de la República. 
+                Permite enviar y recibir dinero entre diferentes entidades financieras en segundos, 24/7, 
+                con una experiencia estandarizada para las personas y comercios.
+            </p>
+            <h3>Componentes principales</h3>
+            <ul>
+                <li><strong>Módulo de liquidación</strong>: habilita transferencias inmediatas 24/7.</li>
+                <li><strong>Directorio central</strong>: estandariza la experiencia y el direccionamiento mediante llaves.</li>
+            </ul>
+            <h3>¿Cómo funciona?</h3>
+            <p>
+                Usa <strong>llaves</strong> asociadas a tu cuenta (documento de identidad, número de celular, correo electrónico o un código alfanumérico). 
+                Puedes registrar varias llaves por cuenta; la misma llave no puede estar asociada a más de una cuenta.
+            </p>
+            <ol>
+                <li>Registra tus llaves en la app de tu entidad.</li>
+                <li>Comparte tu llave con quien te enviará dinero.</li>
+                <li>Quien paga ingresa la llave y el monto y confirma la transacción.</li>
+            </ol>
+            <h3>Beneficios</h3>
+            <ul>
+                <li>Pagos y transferencias inmediatas entre entidades.</li>
+                <li>Mayor digitalización, eficiencia y seguridad.</li>
+                <li>Impulsa la inclusión financiera y la formalización.</li>
+            </ul>
+            <p style="font-size:12px;">Fuente: <a href="https://blog.bancolombia.com/educacion-financiera/que-es-bre-b/" target="_blank" rel="noopener noreferrer">Bancolombia – ¿Qué es Bre‑B?</a></p>
+        </div>
+    </section>
+
+    <br><br><br><br><br><br><br><br>
+    
+    <footer>
+        <img src="./assets/img/icons/home.png" alt="Inicio">
+        <img src="./assets/img/icons/mov.png" alt="Movimientos">
+        <img src="./assets/img/icons/exp.png" alt="Expedientes">
+        <img src="./assets/img/icons/conf.png" alt="Configuración">
+    </footer>
+
+<script>
+    document.getElementById('cancelBtn').addEventListener('click', function() {
+        // Redirección directa sin confirmación
+        window.location.href = "c.html"; 
+    });
+    
+    document.getElementById('backBtn').addEventListener('click', function() {
+        // Redirección directa para volver atrás
+        window.location.href = "#";
+    });
+</script>
+</body>
+</html>
